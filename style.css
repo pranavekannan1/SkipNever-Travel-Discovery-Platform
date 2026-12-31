@@ -1,0 +1,48 @@
+
+h1{
+    font-family: Arial, sans-serif;
+    font-size: 24px;
+    color: #0077ff;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#hero{
+    background-image: url('hero.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+#destinations{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 20px;
+    background-color: #00d9ff;
+}
+
+.nav-links{
+    display: flex;
+    justify-content: space-around;
+    background-color: #0077ff;
+    padding: 10px;
+}
+
+.destination-card{
+    width: 300px;
+    margin: 20px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 15px;
+}
