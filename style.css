@@ -26,9 +26,7 @@ h1{
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 20px;
-    flex-wrap: wrap;
-    justify-content: space-around;
-    padding: 20px;
+    padding: 30px;
     background-color: #00d9ff;
 }
 
@@ -40,8 +38,6 @@ h1{
 }
 
 .destination-card{
-    width: 300px;
-    margin: 20px;
     background-color: #ffffff;
     border-radius: 10px;
     overflow: hidden;
