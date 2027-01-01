@@ -23,7 +23,9 @@ h1{
 }
 
 #destinations{
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
     flex-wrap: wrap;
     justify-content: space-around;
     padding: 20px;
@@ -46,3 +48,26 @@ h1{
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
     padding: 15px;
 }
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{
+    font-size: 24px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+nav ul{
+    display: flex;
+        list-style-type: none;
+        justify-content: space-between;
+        margin: 0;
+        padding: 0;
+        border: none;
+        width: 100%;
+        gap: 20px;
+    }
